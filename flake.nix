@@ -49,7 +49,7 @@
           originName = "Geist";
           family = "Intersperse";
           subfamily = "Regular";
-          features = ["ss04" "ss05" "ss06" "ss08"];
+          features = ["ss01" "ss04" "ss05" "ss06" "ss08"];
           originalCopyright = "2024 The Geist Project Authors";
         };
         installItalic = runFreezeFont {
@@ -57,7 +57,7 @@
           originName = "Geist Italic";
           family = "Intersperse";
           subfamily = "Italic";
-          features = ["ss04" "ss05" "ss06" "ss08"];
+          features = ["ss01" "ss04" "ss05" "ss06" "ss08"];
           originalCopyright = "2024 The Geist Project Authors";
         };
         installCodeRegular = runFreezeFont {
@@ -65,7 +65,7 @@
           originName = "Geist Mono";
           family = "Intersperse Code";
           subfamily = "Regular";
-          features = ["ss03" "ss04" "ss06" "ss08"];
+          features = ["ss01" "ss03" "ss04" "ss06" "ss08"];
           originalCopyright = "2024 The Geist Project Authors";
         };
         installCodeItalic = runFreezeFont {
